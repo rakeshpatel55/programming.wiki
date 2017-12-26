@@ -2,7 +2,7 @@ For most of us Google indexing your site is like a dream come true. Then why wou
 
 Now you must be thinking that even though you have started work on your website but have not put up links in order to get the search engines to find you, you are mistaken. Search engines don’t work just on the basis of links, they even consider your content. However, fret not, it is very easy to hide a WordPress website from search engines. 
 
-In the following post, I would like to mention a few ways/methods through which one can easily disable the search feature in WordPress. Apart from this, you will come across numerous [skille WordPress developers](https://www.etatvasoft.com/open-source-cms/wordpress-development/) who are ready to help. 
+In the following post, I would like to mention a few ways/methods through which one can easily disable the search feature in WordPress. Apart from this, you will come across numerous [skilled WordPress developers](https://www.etatvasoft.com/open-source-cms/wordpress-development/) who are ready to help. 
 
 ![wordpress search](https://i.imgur.com/trFt4tU.png)
 
